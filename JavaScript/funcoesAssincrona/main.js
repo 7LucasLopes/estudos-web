@@ -1,5 +1,5 @@
 // setTimeOut() executa uma função depois de um intervalo de tempo especificado
-
+/*
 setTimeout(() => {
     console.log("Olá, Lucas Lopes");
 }, 2000);// tempo em milissegundos
@@ -19,3 +19,47 @@ const interval = setInterval(() => {
         clearInterval(interval)
     }
 }, 2000);
+*/
+
+// Função que retorna uma Promise.
+
+function asyncFunction() {
+    return new Promise((resolve, reject) => {
+        // Simula uma operação assíncrona 
+        setTimeout(() => {
+            const isSuccess = false
+
+            if (isSuccess) {
+                resolve("A operação foi concluída com sucesso!")
+            }
+            else {
+                reject("Aldo deu errado")
+            }
+        }, 3000)
+    })
+}
+/*
+asyncFunction()
+    .then((response) => {
+        console.log("Sucesso:", response);
+    })
+    .catch((error) => {
+        console.log("Erro:", error)
+    })
+    .finally(() => {{
+        console.log("Fim da execução")
+    }})
+*/
+
+async function fetch() {
+    try {
+        const response = await asyncFunction();
+        console.log("Sucesso:", response)
+    } catch (error) {
+        console.log("Erro:", error)
+    } finally {
+        console.log("Fim da execução")
+    }
+}
+
+fetch()
