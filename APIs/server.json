@@ -1,0 +1,24 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "mouse",
+      "price": 150
+    },
+    {
+      "id": "2",
+      "name": "teclado",
+      "price": 350
+    },
+    {
+      "id": "3",
+      "name": "monitor",
+      "price": 1000
+    },
+    {
+      "id": "1797287071408",
+      "name": "desktop",
+      "price": "5000"
+    }
+  ]
+}
